@@ -36,7 +36,7 @@ export class P2PRoomClient {
     this.isHost = createdByMe;
     this.hostId = createdByMe ? selfId : '';
 
-    const room = joinRoom({ appId: 'snake-trupti-arena-v1' }, roomId.toUpperCase());
+    const room = joinRoom({ appId: 'rob-snake-arena-v1' }, roomId.toUpperCase());
     this.room = room;
 
     const [sendHello, onHello] = room.makeAction<{ name: string }>('hello');
