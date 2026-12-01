@@ -16,7 +16,7 @@ app.innerHTML = `
   <div class="app-shell">
     <header class="topbar">
       <div class="brand">
-        <h1>🐍 Snake Trupti</h1>
+        <h1>🐍 Rob Snake</h1>
         <span id="status-badge" class="badge">Lobby</span>
       </div>
       <div id="room-bar" class="room-bar" style="display: none;">

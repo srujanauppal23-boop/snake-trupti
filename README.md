@@ -1,4 +1,4 @@
-# Snake Trupti — Multiplayer Snake Arena
+# Rob Snake — Multiplayer Snake Arena
 
 A real-time multiplayer Snake game designed for **one-click import & deploy on Vercel** (zero environment variables or backend setup required).
 
